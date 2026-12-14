@@ -11,10 +11,10 @@
 // ============================================================
 
 // ---------- Connection details ----------
-$DB_HOST = 'sql305.infinityfree.com';        // address of the MySQL server
-$DB_NAME = 'if0_43554654_travel_agency';     // name of the database
-$DB_USER = 'if0_43554654';                   // database username
-$DB_PASS = 'pP9po5hK11';                     // database password (keep it secret!)
+$DB_HOST = 'localhost';        // address of the MySQL server
+$DB_NAME = 'travel_agency';     // name of the database
+$DB_USER = 'root';                   // database username
+$DB_PASS = '';                     // database password (keep it secret!)
 
 // ---------- Try to connect ----------
 // PDO = PHP Data Objects, the safe, modern way to talk to MySQL.
